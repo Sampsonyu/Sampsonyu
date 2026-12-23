@@ -1,42 +1,42 @@
 {
   "timeline-light": {
-    "last_success_utc": "2026-12-22T16:59:01.668688+00:00",
+    "last_success_utc": "2026-12-23T16:44:47.146395+00:00",
     "source": "https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sampsonyu&theme=github"
   },
   "timeline-dark": {
-    "last_success_utc": "2026-12-22T16:59:01.863818+00:00",
+    "last_success_utc": "2026-12-23T16:44:47.342386+00:00",
     "source": "https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sampsonyu&theme=github_dark"
   },
   "stats-light": {
-    "last_success_utc": "2026-12-22T16:59:02.084721+00:00",
+    "last_success_utc": "2026-12-23T16:44:47.487496+00:00",
     "source": "https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sampsonyu&theme=github"
   },
   "stats-dark": {
-    "last_success_utc": "2026-12-22T16:59:02.267433+00:00",
+    "last_success_utc": "2026-12-23T16:44:47.632449+00:00",
     "source": "https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sampsonyu&theme=github_dark"
   },
   "languages-light": {
-    "last_success_utc": "2026-12-22T16:59:02.445506+00:00",
+    "last_success_utc": "2026-12-23T16:44:48.153314+00:00",
     "source": "https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sampsonyu&theme=github"
   },
   "languages-dark": {
-    "last_success_utc": "2026-12-22T16:59:02.608059+00:00",
+    "last_success_utc": "2026-12-23T16:44:48.265439+00:00",
     "source": "https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sampsonyu&theme=github_dark"
   },
   "pr-opened": {
-    "last_success_utc": "2026-12-22T16:59:03.027325+00:00",
+    "last_success_utc": "2026-12-23T16:44:48.626449+00:00",
     "source": "https://img.shields.io/github/issues-search?query=is%3Apr+is%3Apublic+author%3ASampsonyu&label=PRs+opened&color=0969da&logo=github"
   },
   "pr-open": {
-    "last_success_utc": "2026-12-22T16:59:03.301295+00:00",
+    "last_success_utc": "2026-12-23T16:44:49.127208+00:00",
     "source": "https://img.shields.io/github/issues-search?query=is%3Apr+is%3Apublic+author%3ASampsonyu+is%3Aopen&label=PRs+open&color=1a7f37&logo=github"
   },
   "pr-merged": {
-    "last_success_utc": "2026-12-22T16:59:03.792985+00:00",
+    "last_success_utc": "2026-12-23T16:44:49.529536+00:00",
     "source": "https://img.shields.io/github/issues-search?query=is%3Apr+is%3Apublic+author%3ASampsonyu+is%3Amerged&label=PRs+merged&color=8250df&logo=github"
   },
   "pr-closed": {
-    "last_success_utc": "2026-12-22T16:59:04.385579+00:00",
+    "last_success_utc": "2026-12-23T16:44:50.294052+00:00",
     "source": "https://img.shields.io/github/issues-search?query=is%3Apr+is%3Apublic+author%3ASampsonyu+is%3Aclosed+is%3Aunmerged&label=PRs+closed+%28unmerged%29&color=6e7781&logo=github"
   }
 }
